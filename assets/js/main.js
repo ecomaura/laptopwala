@@ -1,8 +1,8 @@
-/* LaptopWala.com v1.3.0 */
+/* LaptopWala.com v1.3.1 */
 (()=>{const WA='918108366640',$=(s,c=document)=>[...c.querySelectorAll(s)];
 const nav=document.querySelector('.nav'),mn=document.querySelector('.menu'),bg=document.querySelector('.burger');
 addEventListener('scroll',()=>nav.classList.toggle('sc',scrollY>10),{passive:true});
-bg&&bg.addEventListener('click',()=>{const o=mn.classList.toggle('open');bg.setAttribute('aria-expanded',o)});
+const tg=o=>{mn.classList.toggle('open',o);document.body.classList.toggle('lock',o);bg.setAttribute('aria-expanded',o);bg.querySelector('use').setAttribute('href',o?'#i-plus':'#i-menu')};bg&&bg.addEventListener('click',()=>tg(!mn.classList.contains('open')));addEventListener('keydown',e=>{if(e.key==='Escape')tg(false)});document.addEventListener('click',e=>{if(mn.classList.contains('open')&&!e.target.closest('.menu,.burger'))tg(false)});
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);if(e.target.dataset.n)count(e.target)}}),{threshold:.15});
 $('.rv,.head,[data-n]').forEach((el,i)=>{if(el.classList.contains('rv'))el.style.setProperty('--d',(i%4)*.08+'s');io.observe(el)});
 function count(el){const n=+el.dataset.n,s=el.dataset.s||'',t=1600,t0=performance.now();(function f(t1){const p=Math.min((t1-t0)/t,1);el.textContent=Math.round(n*(1-Math.pow(1-p,4))).toLocaleString('en-IN')+s;if(p<1)requestAnimationFrame(f)})(t0)}
