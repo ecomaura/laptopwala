@@ -1,4 +1,4 @@
-/* LaptopWala.com v1.1.0 */
+/* LaptopWala.com v1.2.0 */
 :root{--red:#c1121f;--red2:#8f0d16;--ink:#14161a;--mute:#5b616b;--bg:#fafafb;--line:#e8e9ec;--wa:#25d366;--r:18px;--ease:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
 @view-transition{navigation:auto}
@@ -114,3 +114,4 @@ footer .logo img{background:#fff;border-radius:14px;padding:6px 10px;height:76px
 .menu.open{transform:none}.nav .burger{position:relative;z-index:70}.sub{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;border:0;padding:0 0 0 12px}.dd .i{display:none}}
 @media(max-width:640px){section{padding:60px 0}.g3,.g2,.g6{grid-template-columns:1fr 1fr}.g3,.g2{grid-template-columns:1fr}.top div:first-child{display:none}.trust .wrap{grid-template-columns:1fr 1fr}.trust div{border:0;padding:8px 4px;font-size:.8rem}.f .row{grid-template-columns:1fr}.band{padding:34px 24px}footer .grid{grid-template-columns:1fr}.logo img{height:66px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+.ph.real{background:#fff;border:1px solid var(--line)}.ph.real img{object-fit:contain;padding:6px}.ph.real.cv{border:0}.ph.real.cv img{object-fit:cover;padding:0}.hero .ph.real{box-shadow:0 40px 70px rgba(20,22,26,.18)}

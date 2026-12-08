@@ -1,4 +1,4 @@
-/* LaptopWala.com v1.1.0 */
+/* LaptopWala.com v1.2.0 */
 (()=>{const WA='918108366640',$=(s,c=document)=>[...c.querySelectorAll(s)];
 const nav=document.querySelector('.nav'),mn=document.querySelector('.menu'),bg=document.querySelector('.burger');
 addEventListener('scroll',()=>nav.classList.toggle('sc',scrollY>10),{passive:true});
